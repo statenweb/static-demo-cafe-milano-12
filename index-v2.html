@@ -7,34 +7,32 @@
     <meta name="description" content="BUSINESS_NAME: Cafe Milano Pizzeria and Restaurant">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="./output.css">
+    <link href="./output.css" rel="stylesheet">
 </head>
 <body class="font-body">
     <!-- Navigation -->
-    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+    <nav class="bg-white shadow-lg fixed w-full z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <!-- Logo -->
                 <div class="flex-shrink-0">
-                    <img src="logo.png" alt="Cafe Milano Pizzeria and Restaurant" class="h-12 w-auto">
+                    <img class="h-12 w-auto" src="logo.png" alt="Cafe Milano Pizzeria and Restaurant">
                 </div>
-                
+
                 <!-- Desktop Navigation -->
                 <div class="hidden md:block">
-                    <div class="ml-10 flex items-center space-x-8">
-                        <a href="#home" class="text-gray-900 hover:text-primary px-3 py-2 font-semibold transition-colors">Home</a>
-                        <a href="#menu" class="text-gray-900 hover:text-primary px-3 py-2 font-semibold transition-colors">Menu</a>
-                        <a href="#about" class="text-gray-900 hover:text-primary px-3 py-2 font-semibold transition-colors">About</a>
-                        <a href="#contact" class="text-gray-900 hover:text-primary px-3 py-2 font-semibold transition-colors">Contact</a>
-                        <a href="tel:(718)720-1313" class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-red-700 transition-colors">
-                            <i class="fas fa-phone mr-2"></i>Order Now
-                        </a>
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-900 hover:text-primary px-3 py-2 text-sm font-semibold">HOME</a>
+                        <a href="#about" class="text-gray-900 hover:text-primary px-3 py-2 text-sm font-semibold">ABOUT</a>
+                        <a href="#menu" class="text-gray-900 hover:text-primary px-3 py-2 text-sm font-semibold">MENU</a>
+                        <a href="#contact" class="text-gray-900 hover:text-primary px-3 py-2 text-sm font-semibold">CONTACT</a>
+                        <a href="tel:(718)720-1313" class="bg-primary text-white px-6 py-2 rounded-full text-sm font-semibold hover:bg-opacity-90 transition duration-300">ORDER NOW</a>
                     </div>
                 </div>
 
                 <!-- Mobile menu button -->
                 <div class="md:hidden">
-                    <button id="mobile-menu-button" class="text-gray-900 hover:text-primary focus:outline-none">
+                    <button id="mobile-menu-button" class="text-gray-900 hover:text-gray-900 focus:outline-none">
                         <i class="fas fa-bars text-xl"></i>
                     </button>
                 </div>
@@ -42,84 +40,71 @@
         </div>
 
         <!-- Mobile Navigation -->
-        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
-            <div class="px-2 pt-2 pb-3 space-y-1">
-                <a href="#home" class="block px-3 py-2 text-gray-900 hover:text-primary font-semibold">Home</a>
-                <a href="#menu" class="block px-3 py-2 text-gray-900 hover:text-primary font-semibold">Menu</a>
-                <a href="#about" class="block px-3 py-2 text-gray-900 hover:text-primary font-semibold">About</a>
-                <a href="#contact" class="block px-3 py-2 text-gray-900 hover:text-primary font-semibold">Contact</a>
-                <a href="tel:(718)720-1313" class="block mx-3 mt-4 bg-primary text-white px-4 py-2 rounded-full font-semibold text-center">
-                    <i class="fas fa-phone mr-2"></i>Order Now
-                </a>
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
+                <a href="#home" class="block px-3 py-2 text-gray-900 font-semibold">HOME</a>
+                <a href="#about" class="block px-3 py-2 text-gray-900 hover:text-primary">ABOUT</a>
+                <a href="#menu" class="block px-3 py-2 text-gray-900 hover:text-primary">MENU</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-900 hover:text-primary">CONTACT</a>
+                <a href="tel:(718)720-1313" class="block mx-3 mt-4 bg-primary text-white px-4 py-2 rounded-full text-center font-semibold">ORDER NOW</a>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section - Split Screen -->
-    <section id="home" class="pt-20 min-h-screen flex items-center">
+    <section id="home" class="pt-20 min-h-screen flex items-center bg-gradient-to-br from-gray-900 to-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <!-- Content Side -->
-                <div class="space-y-8">
+                <div class="text-white space-y-8">
                     <div class="space-y-6">
-                        <div class="inline-block bg-gradient-to-r from-primary to-red-700 text-white px-6 py-2 rounded-full text-sm font-semibold">
-                            <i class="fas fa-star mr-2"></i>Over 30 Years of Excellence
-                        </div>
-                        <h1 class="font-heading text-5xl lg:text-6xl text-gray-900 leading-tight">
+                        <h1 class="font-heading text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
                             Authentic
-                            <span class="text-primary block">Italian</span>
-                            Experience
+                            <span class="block text-primary">Italian</span>
+                            <span class="block">Cuisine</span>
                         </h1>
-                        <p class="text-xl text-gray-700 leading-relaxed">
-                            Great homemade Italian food combined with a comfortable and casual atmosphere. 
-                            Best Italian pizzeria in town with over 30 years of experience serving authentic Italian food.
+                        <p class="text-xl md:text-2xl text-gray-800 leading-relaxed">
+                            Great homemade Italian food combined with a comfortable and casual atmosphere
+                        </p>
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Cafe Milano has been serving Staten Island since 1993 with over 30 years of experience in authentic Italian cuisine. We pride ourselves on friendly service, fast delivery, and the quality and freshness of our delicious pizza and homemade Italian food.
                         </p>
                     </div>
-                    
+
                     <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#menu" class="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-red-700 transition-all transform hover:scale-105 text-center">
-                            <i class="fas fa-utensils mr-3"></i>View Menu
+                        <a href="tel:(718)720-1313" class="bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transition duration-300 text-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            Order Now
                         </a>
-                        <a href="tel:(718)720-1313" class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary hover:text-white transition-all text-center">
-                            <i class="fas fa-phone mr-3"></i>(718) 720-1313
+                        <a href="#menu" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-gray-900 transition duration-300 text-center">
+                            View Menu
                         </a>
                     </div>
 
-                    <!-- Quick Stats -->
-                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-gray-200">
+                    <div class="flex items-center space-x-6 pt-4">
                         <div class="text-center">
                             <div class="text-3xl font-bold text-primary">30+</div>
-                            <div class="text-gray-600 text-sm">Years Experience</div>
+                            <div class="text-sm text-gray-700">Years Experience</div>
                         </div>
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-primary">1993</div>
-                            <div class="text-gray-600 text-sm">Established</div>
-                        </div>
+                        <div class="h-12 w-px bg-gray-600"></div>
                         <div class="text-center">
                             <div class="text-3xl font-bold text-primary">★★★★★</div>
-                            <div class="text-gray-600 text-sm">Local Favorite</div>
+                            <div class="text-sm text-gray-700">Customer Rated</div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Image Side -->
                 <div class="relative">
-                    <div class="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
-                        <img src="hero-v2.jpg" alt="Delicious Italian Pizza" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
-                        
-                        <!-- Floating Card -->
-                        <div class="absolute bottom-8 left-8 right-8 bg-white rounded-xl p-6 shadow-xl">
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <h3 class="font-semibold text-gray-900 mb-1">Fresh Daily</h3>
-                                    <p class="text-gray-600 text-sm">Homemade pizza & Italian specialties</p>
-                                </div>
-                                <div class="bg-accent text-white p-3 rounded-full">
-                                    <i class="fas fa-pizza-slice text-xl"></i>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="hero-v2.jpg" alt="Delicious Italian pizza and pasta at Cafe Milano" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Floating elements -->
+                    <div class="absolute -top-6 -right-6 bg-primary text-white p-4 rounded-full shadow-lg">
+                        <i class="fas fa-pizza-slice text-2xl"></i>
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-secondary text-white p-4 rounded-full shadow-lg">
+                        <i class="fas fa-utensils text-2xl"></i>
                     </div>
                 </div>
             </div>
@@ -130,45 +115,41 @@
     <section class="py-20 bg-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="font-heading text-4xl lg:text-5xl text-gray-900 mb-6">
-                    Why Choose <span class="text-primary">Cafe Milano</span>
-                </h2>
-                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
-                    Discover what makes us Staten Island's favorite Italian restaurant for over three decades
-                </p>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose Cafe Milano?</h2>
+                <p class="text-xl text-gray-900 max-w-3xl mx-auto">Experience the difference that three decades of passion and dedication makes</p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-history text-2xl"></i>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-award text-2xl text-white"></i>
                     </div>
-                    <h3 class="font-heading text-xl text-gray-900 mb-4">30+ Years Experience</h3>
-                    <p class="text-gray-700">Over 30 years of experience serving authentic Italian cuisine with traditional recipes passed down through generations.</p>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4 text-center">30+ Years Experience</h3>
+                    <p class="text-gray-900 text-center">Over three decades of serving authentic Italian cuisine to Staten Island families</p>
                 </div>
 
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="bg-secondary text-white w-16 h-16 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-leaf text-2xl"></i>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-truck text-2xl text-white"></i>
                     </div>
-                    <h3 class="font-heading text-xl text-gray-900 mb-4">Fresh Daily</h3>
-                    <p class="text-gray-700">Fresh homemade pizza and Italian specialties prepared daily using the finest ingredients and traditional methods.</p>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4 text-center">Multiple Options</h3>
+                    <p class="text-gray-900 text-center">Takeout, delivery, and dine-in options available for your convenience</p>
                 </div>
 
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="bg-accent text-white w-16 h-16 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-shipping-fast text-2xl"></i>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-leaf text-2xl text-white"></i>
                     </div>
-                    <h3 class="font-heading text-xl text-gray-900 mb-4">Fast Service</h3>
-                    <p class="text-gray-700">Fast delivery, takeout, and comfortable dine-in atmosphere with friendly neighborhood service.</p>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4 text-center">Fresh Daily</h3>
+                    <p class="text-gray-900 text-center">Fresh homemade pizza and Italian specialties made daily with quality ingredients</p>
                 </div>
 
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-dollar-sign text-2xl"></i>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-heart text-2xl text-white"></i>
                     </div>
-                    <h3 class="font-heading text-xl text-gray-900 mb-4">Affordable Pricing</h3>
-                    <p class="text-gray-700">Quality Italian food at affordable prices, making authentic cuisine accessible to everyone in the community.</p>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4 text-center">Friendly Service</h3>
+                    <p class="text-gray-900 text-center">Fast delivery and friendly neighborhood service you can count on</p>
                 </div>
             </div>
         </div>
@@ -177,218 +158,136 @@
     <!-- About Section -->
     <section id="about" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div class="space-y-8">
-                    <div class="space-y-6">
-                        <div class="inline-block bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
-                            Our Story
-                        </div>
-                        <h2 class="font-heading text-4xl lg:text-5xl text-gray-900">
-                            A Legacy of <span class="text-primary">Italian Excellence</span>
-                        </h2>
-                        <div class="h-1 w-20 bg-gradient-to-r from-primary to-accent"></div>
-                    </div>
-                    
-                    <div class="space-y-6 text-gray-700 text-lg leading-relaxed">
-                        <p>
-                            Cafe Milano first opened its doors on Staten Island in 1993, with owners John Lucchese and Eric Stropoli 
-                            working hard to maintain quality and freshness of their delicious pizza and homemade Italian food.
+                    <div>
+                        <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-6">Our Story</h2>
+                        <p class="text-lg text-gray-900 leading-relaxed mb-6">
+                            Cafe Milano first opened its doors on Staten Island in 1993, owned by John Lucchese and Eric Stropoli who have worked very hard to maintain quality and freshness.
                         </p>
-                        <p>
-                            For over three decades, we've been committed to serving our community with authentic Italian flavors, 
-                            traditional recipes, and the warm hospitality that makes every meal a memorable experience.
-                        </p>
-                        <p>
-                            They look forward to serving Staten Island for many years to come with their recipe for success: 
-                            quality ingredients, traditional preparation methods, and genuine care for every customer.
+                        <p class="text-lg text-gray-900 leading-relaxed">
+                            We look forward to serving Staten Island for many years to come with our recipe for success: authentic Italian recipes, fresh ingredients, and a commitment to making every meal memorable.
                         </p>
                     </div>
 
-                    <div class="flex items-center space-x-8 pt-4">
+                    <div class="grid grid-cols-2 gap-8">
                         <div class="text-center">
-                            <div class="text-2xl font-bold text-primary">Since 1993</div>
-                            <div class="text-gray-600">Serving Staten Island</div>
+                            <div class="text-4xl font-bold text-primary mb-2">1993</div>
+                            <div class="text-gray-900">Established</div>
                         </div>
                         <div class="text-center">
-                            <div class="text-2xl font-bold text-primary">Family Owned</div>
-                            <div class="text-gray-600">Traditional Recipes</div>
+                            <div class="text-4xl font-bold text-primary mb-2">1000s</div>
+                            <div class="text-gray-900">Happy Customers</div>
                         </div>
                     </div>
                 </div>
 
                 <div class="relative">
-                    <div class="bg-gradient-to-br from-primary to-accent rounded-2xl p-8 text-white">
-                        <div class="space-y-6">
-                            <div class="flex items-center space-x-4">
-                                <div class="bg-white text-primary p-3 rounded-full">
-                                    <i class="fas fa-quote-left text-xl"></i>
-                                </div>
-                                <h3 class="font-heading text-2xl">Our Promise</h3>
-                            </div>
-                            <blockquote class="text-lg leading-relaxed">
-                                "We pride ourselves on friendly service and fast delivery with takeout, delivery, and dine-in options. 
-                                Every dish is prepared with love and the finest ingredients to bring you the authentic taste of Italy."
-                            </blockquote>
-                            <div class="pt-4">
-                                <div class="font-semibold">John Lucchese & Eric Stropoli</div>
-                                <div class="text-white">Owners, Cafe Milano</div>
-                            </div>
-                        </div>
+                    <div class="aspect-video rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="hero-v2.jpg" alt="Inside Cafe Milano restaurant" class="w-full h-full object-cover">
                     </div>
+                    <div class="absolute inset-0 bg-primary bg-opacity-20 rounded-2xl"></div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- CTA Section -->
-    <section class="py-20 bg-gradient-to-r from-primary to-red-700">
+    <section class="py-20 bg-primary">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="space-y-8">
-                <div class="space-y-4">
-                    <h2 class="font-heading text-4xl lg:text-5xl text-white">
-                        Ready to Experience Authentic Italian?
-                    </h2>
-                    <p class="text-xl text-white max-w-2xl mx-auto">
-                        Join thousands of satisfied customers who have made Cafe Milano their go-to destination 
-                        for authentic Italian cuisine since 1993.
-                    </p>
-                </div>
-                
-                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="tel:(718)720-1313" class="bg-white text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-all transform hover:scale-105">
-                        <i class="fas fa-phone mr-3"></i>Call (718) 720-1313
-                    </a>
-                    <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-primary transition-all">
-                        <i class="fas fa-map-marker-alt mr-3"></i>Visit Our Location
-                    </a>
-                </div>
-
-                <!-- Service Options -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-12">
-                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-gray-900">
-                        <i class="fas fa-store text-3xl mb-4"></i>
-                        <h3 class="font-semibold text-lg mb-2">Dine-In</h3>
-                        <p class="text-white">Comfortable casual atmosphere</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-gray-900">
-                        <i class="fas fa-shopping-bag text-3xl mb-4"></i>
-                        <h3 class="font-semibold text-lg mb-2">Takeout</h3>
-                        <p class="text-white">Quick pickup available</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-gray-900">
-                        <i class="fas fa-truck text-3xl mb-4"></i>
-                        <h3 class="font-semibold text-lg mb-2">Delivery</h3>
-                        <p class="text-white">Fast delivery to your door</p>
-                    </div>
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-6">
+                Ready to Taste Authentic Italy?
+            </h2>
+            <p class="text-xl text-gray-100 mb-10 leading-relaxed">
+                Experience the flavors that have been delighting Staten Island families for over 30 years. Call now to place your order or visit us today!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="tel:(718)720-1313" class="bg-white text-primary px-10 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition duration-300 flex items-center">
+                    <i class="fas fa-phone mr-3"></i>
+                    (718) 720-1313
+                </a>
+                <div class="flex items-center text-white">
+                    <i class="fas fa-map-marker-alt mr-3 text-xl"></i>
+                    <span class="text-lg">401 Forest Ave, Staten Island, NY</span>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer id="contact" class="bg-gray-900 text-white">
+    <footer class="bg-gray-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Brand Column -->
-                <div class="lg:col-span-1 space-y-6">
-                    <img src="logo.png" alt="Cafe Milano Pizzeria and Restaurant" class="h-12 w-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- About Column -->
+                <div class="space-y-6">
+                    <img src="logo.png" alt="Cafe Milano Pizzeria and Restaurant" class="h-12">
                     <p class="text-gray-200 leading-relaxed">
-                        Serving authentic Italian cuisine to Staten Island since 1993. 
-                        Experience the taste of Italy with every bite.
+                        Serving authentic Italian cuisine to Staten Island since 1993. Experience the taste of Italy with every bite.
                     </p>
                     <div class="flex space-x-4">
-                        <a href="#" class="bg-primary hover:bg-red-700 p-3 rounded-full transition-colors">
-                            <i class="fab fa-facebook-f"></i>
+                        <a href="#" class="text-gray-200 hover:text-primary transition duration-300">
+                            <i class="fab fa-facebook-f text-xl"></i>
                         </a>
-                        <a href="#" class="bg-primary hover:bg-red-700 p-3 rounded-full transition-colors">
-                            <i class="fab fa-instagram"></i>
+                        <a href="#" class="text-gray-200 hover:text-primary transition duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
                         </a>
-                        <a href="#" class="bg-primary hover:bg-red-700 p-3 rounded-full transition-colors">
-                            <i class="fab fa-yelp"></i>
-                        </a>
-                        <a href="#" class="bg-primary hover:bg-red-700 p-3 rounded-full transition-colors">
-                            <i class="fab fa-google"></i>
+                        <a href="#" class="text-gray-200 hover:text-primary transition duration-300">
+                            <i class="fab fa-yelp text-xl"></i>
                         </a>
                     </div>
                 </div>
 
                 <!-- Quick Links -->
-                <div class="space-y-6">
-                    <h3 class="font-heading text-xl">Quick Links</h3>
-                    <ul class="space-y-3">
-                        <li><a href="#home" class="text-gray-200 hover:text-white transition-colors">Home</a></li>
-                        <li><a href="#menu" class="text-gray-200 hover:text-white transition-colors">Menu</a></li>
-                        <li><a href="#about" class="text-gray-200 hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="#contact" class="text-gray-200 hover:text-white transition-colors">Contact</a></li>
-                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">Catering</a></li>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#home" class="text-gray-200 hover:text-primary transition duration-300">Home</a></li>
+                        <li><a href="#about" class="text-gray-200 hover:text-primary transition duration-300">About Us</a></li>
+                        <li><a href="#menu" class="text-gray-200 hover:text-primary transition duration-300">Menu</a></li>
+                        <li><a href="#contact" class="text-gray-200 hover:text-primary transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Services</h3>
+                    <ul class="space-y-4">
+                        <li class="text-gray-200">Dine-In</li>
+                        <li class="text-gray-200">Takeout</li>
+                        <li class="text-gray-200">Delivery</li>
+                        <li class="text-gray-200">Catering</li>
                     </ul>
                 </div>
 
                 <!-- Contact Info -->
-                <div class="space-y-6">
-                    <h3 class="font-heading text-xl">Contact Info</h3>
+                <div id="contact">
+                    <h3 class="text-xl font-semibold mb-6">Contact Info</h3>
                     <div class="space-y-4">
-                        <div class="flex items-start space-x-3">
-                            <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-primary"></i>
                             <div class="text-gray-200">
                                 401 Forest Ave<br>
                                 Staten Island, NY 10310
                             </div>
                         </div>
-                        <div class="flex items-center space-x-3">
-                            <i class="fas fa-phone text-primary"></i>
-                            <a href="tel:(718)720-1313" class="text-gray-200 hover:text-white transition-colors">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-primary"></i>
+                            <a href="tel:(718)720-1313" class="text-gray-200 hover:text-primary transition duration-300">
                                 (718) 720-1313
                             </a>
                         </div>
-                        <div class="flex items-center space-x-3">
-                            <i class="fas fa-envelope text-primary"></i>
-                            <a href="mailto:info@cafemilano.com" class="text-gray-200 hover:text-white transition-colors">
-                                info@cafemilano.com
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Hours -->
-                <div class="space-y-6">
-                    <h3 class="font-heading text-xl">Hours</h3>
-                    <div class="space-y-2 text-gray-200">
-                        <div class="flex justify-between">
-                            <span>Mon - Thu:</span>
-                            <span>11am - 10pm</span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span>Fri - Sat:</span>
-                            <span>11am - 11pm</span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span>Sunday:</span>
-                            <span>12pm - 10pm</span>
-                        </div>
-                    </div>
-                    <div class="bg-primary/20 border border-primary/30 rounded-lg p-4">
-                        <div class="flex items-center space-x-2 text-primary">
-                            <i class="fas fa-clock"></i>
-                            <span class="font-semibold">Open Now</span>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock mr-3 text-primary"></i>
+                            <span class="text-gray-200">Mon-Sun: 11AM-10PM</span>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Bottom Bar -->
-        <div class="border-t border-gray-800">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-                    <p class="text-gray-200 text-center md:text-left">
-                        © 2024 Cafe Milano Pizzeria and Restaurant. All rights reserved.
-                    </p>
-                    <div class="flex space-x-6">
-                        <a href="#" class="text-gray-200 hover:text-white transition-colors text-sm">Privacy Policy</a>
-                        <a href="#" class="text-gray-200 hover:text-white transition-colors text-sm">Terms of Service</a>
-                    </div>
-                </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-200">
+                    © 2024 Cafe Milano Pizzeria and Restaurant. All rights reserved.
+                </p>
             </div>
         </div>
     </footer>
@@ -396,28 +295,14 @@
     <script>
     // Mobile menu toggle
     document.addEventListener('DOMContentLoaded', function() {
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
 
-        if (mobileMenuButton && mobileMenu) {
-            mobileMenuButton.addEventListener('click', function() {
-                mobileMenu.classList.toggle('hidden');
-            });
-        }
-
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
+      if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', function() {
+          mobileMenu.classList.toggle('hidden');
         });
+      }
     });
     </script>
 
